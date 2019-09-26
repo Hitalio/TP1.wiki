@@ -8,6 +8,34 @@
      LEDB -> 42 del gpioMap_t   
 
      *  Se declaran 5 enteros -> pinNamePort, pinNamePin, func, gpioPort, gpioPin
-     *  gpioObtainPinConfig
+     *  Entra a gpioObtainPinConfig -> Le paso la dirección de memoria de los enteros definidos anteriormente para 
+                                       modificarlos.
 
 ![](https://github.com/Hitalio/TP1/blob/master/images/gpioObtainPinConfig.PNG)
+
+          * Guardo un valor en los 5 enteros.
+          * Guardo los valores que están en el vector gpioPinsConfig en la posición LEDB
+                   * Entra a gpioPinsConfig es un vector de tipo pinConfigGpioLpc4337_t, el cuál es de la siguiente forma:
+
+![](https://github.com/Hitalio/TP1/blob/master/images/pinConfigGpioLpc4337_t.PNG)
+
+                    * Los tipos de datos de esa estrucutra son:
+
+                    typedef struct{
+                       int8_t port;
+                       int8_t pin;
+                    } pinConfigLpc4337_t;
+------------------------------------------------------------------------
+                    int8_t
+------------------------------------------------------------------------
+                    typedef struct{
+                       int8_t port;
+                       int8_t pin;
+                    } gpioConfigLpc4337_t;
+------------------------------------------------------------------------
+
+     * Entro a Chip_GPIO_SetPinState
+
+![](https://github.com/Hitalio/TP1/blob/master/images/Chip_GPIO_SetPinState.PNG)
+
+![](https://github.com/Hitalio/TP1/blob/master/images/LPC_GPIO_T.PNG)
