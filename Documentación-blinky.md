@@ -37,5 +37,5 @@
      * Entro a Chip_GPIO_SetPinState
 
 ![](https://github.com/Hitalio/TP1/blob/master/images/Chip_GPIO_SetPinState.PNG)
-
+            Donde el primer tipo de dato es una estructura que define la estructura de puertos
 ![](https://github.com/Hitalio/TP1/blob/master/images/LPC_GPIO_T.PNG)
